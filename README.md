@@ -1,6 +1,6 @@
 # Quant, Trading and Hedge Fund Jobs
 
-**359 open roles at 96 employers** · updated December 22, 2026
+**359 open roles at 96 employers** · updated December 23, 2026
 
 Trader, quant researcher and hedge fund roles at prop trading firms, multi-manager funds and bank trading desks, tagged by experience.
 
