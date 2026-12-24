@@ -31,7 +31,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | BXMA - Multi-Strategy Investing - Structured Capital | New York | 7+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=hedge-funds&utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs) |
+| *Members only* | Multi-Strategy Investing - Structured Capital | New York | 7+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=hedge-funds&utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs) |
 | *Members only* | Graduate Floor Trader 2027 | Chicago | 2027 FT Grad | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=2027-full-time/sales-trading&utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs) |
 | *Members only* | NA Power & Gas Research Internship | Houston | Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs) |
 | *Members only* | Quantitative Research Internship | Houston | Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=hedge-funds&utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs) |
