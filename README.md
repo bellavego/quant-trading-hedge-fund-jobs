@@ -2,7 +2,7 @@
 
 Quant researcher, trader and hedge fund jobs in the US at trading firms, multi-manager funds and bank trading desks. New grad and first jobs come first, then internships, then 2-5 years, then senior roles.
 
-**352 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-search).
+**352 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [Employers on this list (111)](#employers-on-this-list-111) · [First jobs, 0-2 years (104)](#first-jobs-0-2-years-104) · [Internships and summer programs (85)](#internships-and-summer-programs-85) · [2-5 years (145)](#2-5-years-145) · [6+ years and senior titles (18)](#6-years-and-senior-titles-18) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
