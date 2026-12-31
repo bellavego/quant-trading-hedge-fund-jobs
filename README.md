@@ -2,11 +2,9 @@
 
 Quant researcher, trader and hedge fund jobs in the US at trading firms, multi-manager funds and bank trading desks. New grad and first jobs come first, then internships, then 2-5 years, then senior roles.
 
-**344 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-search).
+**344 jobs free to open, no account needed.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/finance/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [Employers on this list (110)](#employers-on-this-list-110) · [First jobs, 0-2 years (103)](#first-jobs-0-2-years-103) · [Internships and summer programs (79)](#internships-and-summer-programs-79) · [2-5 years (142)](#2-5-years-142) · [6+ years and senior titles (20)](#6-years-and-senior-titles-20) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-account). 6 on this list are that new today: [see the titles](#new-in-the-last-3-days-6).
 
 **Closing in the next 7 days (3 jobs)**
 
@@ -14,6 +12,8 @@ Jump to: [More closing dates](#more-closing-dates) · [Employers on this list (1
 - **Jan 3** · [Global Markets Summer Analyst 2028 Internship - New York](https://www.bellavego.com/jobs/bmo-capital-markets-global-markets-summer-analyst-2028-internship-new-york-21f21ce?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · BMO Capital Markets · New York, NY
 - **Jan 3** · [Commodities Trading Summer Analyst Internship Program (Summer 2028 Internship)](https://www.bellavego.com/jobs/castleton-commodities-commodities-trading-summer-analyst-internship-program-summer-2028-inte-852dd3c?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · Castleton Commodities · Stamford, CT +1
 - [More closing dates](#more-closing-dates)
+
+Jump to: [Employers on this list (110)](#employers-on-this-list-110) · [First jobs, 0-2 years (103)](#first-jobs-0-2-years-103) · [Internships and summer programs (79)](#internships-and-summer-programs-79) · [2-5 years (142)](#2-5-years-142) · [6+ years and senior titles (20)](#6-years-and-senior-titles-20) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
 
 **Newest free jobs**
 
@@ -23,15 +23,13 @@ Jump to: [More closing dates](#more-closing-dates) · [Employers on this list (1
 - [Institutional Equity Sales Assistant](https://www.bellavego.com/jobs/keybanc-capital-markets-institutional-equity-sales-assistant-b5bf162?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · KeyBanc Capital Markets · Portland, OR · posted Dec 22
 - [Commodity Options Trader](https://www.bellavego.com/jobs/edgehog-trading-commodity-options-trader-7b527c4?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Edgehog Trading · Chicago, IL · posted Dec 22
 
-**A free account opens 6 newer jobs now** (first jobs, 0-2 years: 2; internships and summer programs: 1; 2-5 years: 3), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-new) or [the titles below](#new-in-the-last-3-days-6). Sign in with Google, no card.
-
-**Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships)
+**Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) · [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships)
 
 **364 open postings from 113 employers on our board** (350 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** IMC Trading (21), Point72 (21), Citigroup (12), Susquehanna International Group (12), Akuna Capital (10), Two Sigma (10). 192 postings state pay and 8 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-trading-hedge-fund-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-trading-hedge-fund-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -485,4 +483,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/quant-trading-hedge-fund-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/quant-trading-hedge-fund-jobs/issues/new).
