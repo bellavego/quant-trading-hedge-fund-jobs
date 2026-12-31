@@ -1,29 +1,31 @@
 # Quant Jobs, Trading Jobs and Hedge Fund Jobs
 
-Quant researcher, trader and hedge fund jobs in the US at trading firms, multi-manager funds and bank trading desks. New grad and first jobs come first, then internships, then 2-5 years, then senior roles.
+Quant researcher, trader and hedge fund jobs in the US at trading firms, multi-manager funds and bank trading desks.
 
-**344 jobs free to read in full.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/finance/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-search).
+**344 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-search).
 
-**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-account). 6 on this list are that new today: [see the titles](#new-in-the-last-3-days-6).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 6 newest roles here now ([titles](#new-in-the-last-3-days-6)).
 
 **Closing in the next 7 days (3 jobs)**
 
-- **Dec 31** · [2028 Capital Markets, Global Markets Sales & Trading Summer Analyst](https://www.bellavego.com/jobs/rbc-capital-markets-2028-capital-markets-global-markets-sales-trading-summer-analyst-f127312?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · RBC Capital Markets · New York, NY
-- **Jan 3** · [Global Markets Summer Analyst 2028 Internship - New York](https://www.bellavego.com/jobs/bmo-capital-markets-global-markets-summer-analyst-2028-internship-new-york-21f21ce?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · BMO Capital Markets · New York, NY
-- **Jan 3** · [Commodities Trading Summer Analyst Internship Program (Summer 2028 Internship)](https://www.bellavego.com/jobs/castleton-commodities-commodities-trading-summer-analyst-internship-program-summer-2028-inte-852dd3c?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · Castleton Commodities · Stamford, CT +1
+- **Dec 31** · [2028 Capital Markets, Global Markets Sales & Trading Summer Analyst](https://www.bellavego.com/jobs/rbc-capital-markets-2028-capital-markets-global-markets-sales-trading-summer-analyst-f127312?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · RBC Capital Markets · New York, NY · Summer 2028 · $110K yearly rate
+- **Jan 3** · [Global Markets Summer Analyst 2028 Internship - New York](https://www.bellavego.com/jobs/bmo-capital-markets-global-markets-summer-analyst-2028-internship-new-york-21f21ce?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · BMO Capital Markets · New York, NY · Summer 2028 · $110K yearly rate
+- **Jan 3** · [Commodities Trading Summer Analyst Internship Program (Summer 2028 Internship)](https://www.bellavego.com/jobs/castleton-commodities-commodities-trading-summer-analyst-internship-program-summer-2028-inte-852dd3c?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · Castleton Commodities · Stamford, CT +1 · Summer 2028
 - [More closing dates](#more-closing-dates)
 
 Jump to: [Employers on this list (110)](#employers-on-this-list-110) · [First jobs, 0-2 years (103)](#first-jobs-0-2-years-103) · [Internships and summer programs (79)](#internships-and-summer-programs-79) · [2-5 years (142)](#2-5-years-142) · [6+ years and senior titles (20)](#6-years-and-senior-titles-20) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
 
-**Newest free jobs**
+**Recent free jobs**
 
-- [Junior Quantitative Researcher](https://www.bellavego.com/jobs/akuna-capital-junior-quantitative-researcher-f1e0435?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Akuna Capital · Chicago, IL · posted Dec 28
-- [Graduate Floor Trader 2027](https://www.bellavego.com/jobs/maven-securities-graduate-floor-trader-2027-acc08e9?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Maven Securities · Chicago, IL · posted Dec 23
-- [NA Power & Gas Research Internship](https://www.bellavego.com/jobs/engelhart-na-power-gas-research-internship-c40f4f5?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Engelhart · Houston, TX · posted Dec 23
-- [Institutional Equity Sales Assistant](https://www.bellavego.com/jobs/keybanc-capital-markets-institutional-equity-sales-assistant-b5bf162?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · KeyBanc Capital Markets · Portland, OR · posted Dec 22
-- [Commodity Options Trader](https://www.bellavego.com/jobs/edgehog-trading-commodity-options-trader-7b527c4?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Edgehog Trading · Chicago, IL · posted Dec 22
+- [Junior Quantitative Researcher](https://www.bellavego.com/jobs/akuna-capital-junior-quantitative-researcher-f1e0435?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Akuna Capital · Chicago, IL · Class of 2027 · $150K a year · posted Dec 28
+- [Quantitative Analyst - Cash Equities Electronic Execution VP](https://www.bellavego.com/jobs/citigroup-quantitative-analyst-cash-equities-electronic-execution-vp-3355135?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Citigroup · New York, NY · 5+ yrs · $520K a year · posted Dec 28
+- [Senior Associate, Structuring](https://www.bellavego.com/jobs/national-life-group-senior-associate-structuring-c8446a9?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · National Life Group · Addison, TX +2 · 3+ yrs · $165K-$242K a year · posted Dec 24
+- [Graduate Floor Trader 2027](https://www.bellavego.com/jobs/maven-securities-graduate-floor-trader-2027-acc08e9?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Maven Securities · Chicago, IL · Class of 2027 · $150K-$190K a year · posted Dec 23
+- [NA Power & Gas Research Internship](https://www.bellavego.com/jobs/engelhart-na-power-gas-research-internship-c40f4f5?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Engelhart · Houston, TX · Internship · posted Dec 23
 
 **Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) · [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships)
+
+New grad and first jobs come first, then internships, then 2-5 years, then senior roles.
 
 **364 open postings from 113 employers on our board** (350 different jobs; some are posted once per office).
 
