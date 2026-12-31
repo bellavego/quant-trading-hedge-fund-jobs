@@ -2,7 +2,7 @@
 
 Quant researcher, trader and hedge fund jobs in the US at trading firms, multi-manager funds and bank trading desks. New grad and first jobs come first, then internships, then 2-5 years, then senior roles.
 
-**344 jobs free to open, no account needed.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/finance/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-search).
+**344 jobs free to read in full.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/finance/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-search).
 
 **A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-account). 6 on this list are that new today: [see the titles](#new-in-the-last-3-days-6).
 
@@ -23,7 +23,7 @@ Jump to: [Employers on this list (110)](#employers-on-this-list-110) · [First j
 - [Institutional Equity Sales Assistant](https://www.bellavego.com/jobs/keybanc-capital-markets-institutional-equity-sales-assistant-b5bf162?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · KeyBanc Capital Markets · Portland, OR · posted Dec 22
 - [Commodity Options Trader](https://www.bellavego.com/jobs/edgehog-trading-commodity-options-trader-7b527c4?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-free) · Edgehog Trading · Chicago, IL · posted Dec 22
 
-**Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) · [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships)
+**Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) · [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships)
 
 **364 open postings from 113 employers on our board** (350 different jobs; some are posted once per office).
 
