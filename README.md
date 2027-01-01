@@ -13,7 +13,7 @@ Quant researcher, trader and hedge fund jobs in the US at trading firms, multi-m
 - **Jan 11** · [US Trader Opportunity](https://www.bellavego.com/jobs/trafigura-us-trader-opportunity-c5c7bf1?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · Trafigura · Houston, TX · 1+ yr
 - [More closing dates](#more-closing-dates)
 
-Jump to: [Employers on this list (110)](#employers-on-this-list-110) · [First jobs, 0-2 years (101)](#first-jobs-0-2-years-101) · [Internships and summer programs (79)](#internships-and-summer-programs-79) · [2-5 years (144)](#2-5-years-144) · [6+ years and senior titles (20)](#6-years-and-senior-titles-20) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
+Jump to: [First jobs, 0-2 years (101)](#first-jobs-0-2-years-101) · [Internships and summer programs (79)](#internships-and-summer-programs-79) · [2-5 years (144)](#2-5-years-144) · [6+ years and senior titles (20)](#6-years-and-senior-titles-20) · [New in the last 3 days (6)](#new-in-the-last-3-days-6) · [Employers on this list (110)](#employers-on-this-list-110)
 
 **Recent free jobs**
 
@@ -27,12 +27,6 @@ Jump to: [Employers on this list (110)](#employers-on-this-list-110) · [First j
 
 New grad and first jobs come first, then internships, then 2-5 years, then senior roles.
 
-**364 open postings from 113 employers on our board** (350 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** IMC Trading (21), Point72 (21), Citigroup (12), Susquehanna International Group (12), Akuna Capital (10), Two Sigma (10). 192 postings state pay and 7 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-trading-hedge-fund-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -43,38 +37,6 @@ New grad and first jobs come first, then internships, then 2-5 years, then senio
 | Mar 15 | IMC Trading | [2027 IMC PhD Fellowship](https://www.bellavego.com/jobs/imc-trading-2027-imc-phd-fellowship-84974a5?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.closing) |
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.deadlines).
-
-## Employers on this list (110)
-
-| Employer | Jobs | First closing date | Where |
-|---|---|---|---|
-| [IMC Trading](https://www.bellavego.com/firms/imc-trading?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 21 | Mar 15 | Chicago, New York |
-| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 21 |  | New York, Chicago, Stamford +1 |
-| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 12 |  | New York |
-| [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 12 |  | New York, Philadelphia, Richmond |
-| [Akuna Capital](https://www.bellavego.com/firms/akuna-capital?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 10 |  | Chicago |
-| [Two Sigma](https://www.bellavego.com/firms/two-sigma?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 10 |  | New York |
-| [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 9 |  | New York, Dallas, Houston |
-| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 9 |  | New York, Sandy |
-| [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 8 |  | New York, Denver |
-| [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 8 | Jan 22 | Chicago, New York, Austin |
-| [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 7 |  | New York |
-| [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 7 |  | New York |
-| [Barclays](https://www.bellavego.com/firms/barclays?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 6 |  | New York |
-| [Edgehog Trading](https://www.bellavego.com/firms/edgehog-trading?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 6 |  | Chicago |
-| [PIMCO](https://www.bellavego.com/firms/pimco?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 6 |  | Newport Beach |
-| [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 6 |  | Chicago |
-| [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | Columbus, Merrimack, Boston +2 |
-| [Gelber Group](https://www.bellavego.com/firms/gelber-group?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | Chicago, White Plains |
-| [Graham Capital](https://www.bellavego.com/firms/graham-capital?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | New York, Norwalk |
-| [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | New York |
-| [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | Saint Louis, New York |
-| [Five Rings](https://www.bellavego.com/firms/five-rings?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 4 |  | New York |
-| [Maven Securities](https://www.bellavego.com/firms/maven-securities?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 4 |  | Chicago |
-| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 4 |  | New York, Philadelphia |
-| [Tower Research Capital](https://www.bellavego.com/firms/tower-research-capital?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 4 |  | New York |
-
-85 more employers have up to 4 jobs each, in the tables below.
 
 ## First jobs, 0-2 years (101)
 
@@ -452,6 +414,46 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Vice President - CIB / Front Office Quantitative Analyst (New York Equity Derivatives) | New York, NY | 5+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/sales-trading?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d0f0175&utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.locked-trial) |
 | Fixed Income Solutions Architect, Vice President - Global Markets - Markets & Investment Solutions | New York, NY | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/sales-trading?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d65793f&utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.locked-trial) |
 | VP or Director, Repo Trader / US Fixed Income Financing | New York, NY | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/sales-trading?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=a5e2c89&utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.locked-trial) |
+
+## This list in numbers
+
+**364 open postings from 113 employers on our board** (350 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** IMC Trading (21), Point72 (21), Citigroup (12), Susquehanna International Group (12), Akuna Capital (10), Two Sigma (10). 192 postings state pay and 7 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-trading-hedge-fund-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
+## Employers on this list (110)
+
+| Employer | Jobs | First closing date | Where |
+|---|---|---|---|
+| [IMC Trading](https://www.bellavego.com/firms/imc-trading?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 21 | Mar 15 | Chicago, New York |
+| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 21 |  | New York, Chicago, Stamford +1 |
+| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 12 |  | New York |
+| [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 12 |  | New York, Philadelphia, Richmond |
+| [Akuna Capital](https://www.bellavego.com/firms/akuna-capital?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 10 |  | Chicago |
+| [Two Sigma](https://www.bellavego.com/firms/two-sigma?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 10 |  | New York |
+| [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 9 |  | New York, Dallas, Houston |
+| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 9 |  | New York, Sandy |
+| [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 8 |  | New York, Denver |
+| [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 8 | Jan 22 | Chicago, New York, Austin |
+| [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 7 |  | New York |
+| [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 7 |  | New York |
+| [Barclays](https://www.bellavego.com/firms/barclays?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 6 |  | New York |
+| [Edgehog Trading](https://www.bellavego.com/firms/edgehog-trading?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 6 |  | Chicago |
+| [PIMCO](https://www.bellavego.com/firms/pimco?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 6 |  | Newport Beach |
+| [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 6 |  | Chicago |
+| [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | Columbus, Merrimack, Boston +2 |
+| [Gelber Group](https://www.bellavego.com/firms/gelber-group?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | Chicago, White Plains |
+| [Graham Capital](https://www.bellavego.com/firms/graham-capital?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | New York, Norwalk |
+| [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | New York |
+| [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 5 |  | Saint Louis, New York |
+| [Five Rings](https://www.bellavego.com/firms/five-rings?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 4 |  | New York |
+| [Maven Securities](https://www.bellavego.com/firms/maven-securities?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 4 |  | Chicago |
+| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 4 |  | New York, Philadelphia |
+| [Tower Research Capital](https://www.bellavego.com/firms/tower-research-capital?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.by-firm) | 4 |  | New York |
+
+85 more employers have up to 4 jobs each, in the tables below.
 
 ## How to read this list
 
