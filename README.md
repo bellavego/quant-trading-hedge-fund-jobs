@@ -21,6 +21,8 @@ Quant researcher, trader and hedge fund jobs in the US at trading firms, multi-m
 - **Jan 11** · [US Trader Opportunity](https://www.bellavego.com/jobs/trafigura-us-trader-opportunity-c5c7bf1?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.top-closing) · Trafigura · Houston, TX · 1+ yr
 - [More closing dates](#more-closing-dates)
 
+**Coming back to this list?** Bookmark it.
+
 Jump to: [First jobs, 0-2 years (100)](#first-jobs-0-2-years-100) · [Internships and summer programs (79)](#internships-and-summer-programs-79) · [2-5 years (139)](#2-5-years-139) · [6+ years and senior titles (20)](#6-years-and-senior-titles-20) · [New in the last 3 days (22)](#new-in-the-last-3-days-22) · [Employers on this list (111)](#employers-on-this-list-111)
 
 **Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) · [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships)
@@ -432,7 +434,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 **Employers with the most open roles:** IMC Trading (21), Point72 (21), Citigroup (12), Susquehanna International Group (12), Goldman Sachs (9), Morgan Stanley (9). 213 postings state pay and 8 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-trading-hedge-fund-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-trading-hedge-fund-jobs/issues/new?template=role.yml).
 
 ## Employers on this list (111)
 
@@ -476,7 +478,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.calendar) for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.answers).
 
 Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-trading-hedge-fund-jobs&utm_content=quant-trading-hedge-fund-jobs.trial) with a Google account, no card.
